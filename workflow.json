@@ -1,0 +1,72 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Habit Data",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "habit_coach_agent",
+        "type": "Agent",
+        "label": "Habit Coach Agent",
+        "nodeCategory": "agent",
+        "agent_id": "699c2a7496978b704a8e8dd0"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Insights Output",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "habit_coach_agent"
+      },
+      {
+        "source": "habit_coach_agent",
+        "target": "output_node"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "node_id": "habit_coach_agent",
+      "agent_id": "699c2a7496978b704a8e8dd0",
+      "name": "Habit Coach Agent",
+      "description": "Analyzes user's habit completion data (streaks, rates, patterns) provided as context and generates motivational insights, personalized tips, and weekly summaries to keep the user engaged",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "agent_type": "single",
+      "capabilities": {
+        "image_output": false,
+        "voice": false,
+        "file_output": false
+      },
+      "response_format": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "AgentResponse",
+          "strict": true,
+          "schema": {
+            "type": "object",
+            "properties": {
+              "motivational_summary": { "type": "string" },
+              "strongest_habits": { "type": "string" },
+              "needs_attention": { "type": "string" },
+              "tips": { "type": "array", "items": { "type": "string" } },
+              "encouraging_message": { "type": "string" }
+            },
+            "required": ["motivational_summary", "strongest_habits", "needs_attention", "tips", "encouraging_message"],
+            "additionalProperties": false
+          }
+        }
+      }
+    }
+  ]
+}

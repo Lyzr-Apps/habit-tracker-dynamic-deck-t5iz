@@ -1,0 +1,11 @@
+{
+  "agents": {
+    "habit_coach_agent": {
+      "agent_id": "699c2a7496978b704a8e8dd0",
+      "name": "Habit Coach Agent",
+      "type": "single",
+      "model": "gpt-4.1",
+      "provider": "openai"
+    }
+  }
+}

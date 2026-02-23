@@ -1,0 +1,26 @@
+{
+  "agent_name": "Habit Coach Agent",
+  "agent_id": "699c2a7496978b704a8e8dd0",
+  "description": "Analyzes user's habit completion data (streaks, rates, patterns) provided as context and generates motivational insights, personalized tips, and weekly summaries to keep the user engaged",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "motivational_summary": "string",
+    "strongest_habits": "string",
+    "needs_attention": "string",
+    "tips": [
+      "string"
+    ],
+    "encouraging_message": "string"
+  },
+  "example_response": {
+    "motivational_summary": "sample string",
+    "strongest_habits": "sample string",
+    "needs_attention": "sample string",
+    "tips": [
+      "sample string"
+    ],
+    "encouraging_message": "sample string"
+  }
+}

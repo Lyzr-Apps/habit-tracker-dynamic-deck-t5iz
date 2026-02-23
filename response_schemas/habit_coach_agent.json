@@ -1,0 +1,14 @@
+{
+  "agent_name": "Habit Coach Agent",
+  "agent_id": "699c2a7496978b704a8e8dd0",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "motivational_summary": "string",
+    "strongest_habits": "string",
+    "needs_attention": "string",
+    "tips": "array of strings",
+    "encouraging_message": "string"
+  }
+}
